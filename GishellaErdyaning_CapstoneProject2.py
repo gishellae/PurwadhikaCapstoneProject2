@@ -401,14 +401,3 @@ def menu_utama():
 
 if __name__ == "__main__":
     menu_utama()
-    #show_all_data_siswa(data_siswa)
-    #search_nis()
-    #search_nama()
-    #data_lulus()
-    #menu_report_data_siswa()
-    #add_siswa()
-    #menu_tambah_data_siswa()
-    #update_siswa()
-    #menu_update_data_siswa()
-    #delete_siswa()
-    #menu_delete_data_siswa()
